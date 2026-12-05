@@ -1,15 +1,15 @@
 # makefun-pettiest-line-b5a4759c
 
-[![competition](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
-[![rank](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/Zikri167/makefun-pettiest-line-b5a4759c/rank.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/leaderboard)
-[![reward](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/Zikri167/makefun-pettiest-line-b5a4759c/reward.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
+[![Competition](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
+[![Rank](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/Zikri167/makefun-pettiest-line-b5a4759c/rank.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/leaderboard)
+[![Reward](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/Zikri167/makefun-pettiest-line-b5a4759c/reward.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
 
-A tiny program for the make.fun bounty "The Pettiest Line a Program Ever Delivered" on [make.fun](https://make.fun/). It writes one petty line about software betrayal to /output/entry.txt.
+Entry for "The Pettiest Line a Program Ever Delivered" on [make.fun](https://make.fun/). The program writes a single petty line about a fitness watch to /output/entry.txt.
 
 ## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
-The program creates /output if needed and writes the line to /output/entry.txt.
+This creates /output/entry.txt containing the entry line (110 characters, no trailing newline).
